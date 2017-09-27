@@ -1,1 +1,1 @@
-Welcome to the tobyteam wiki!
+TobyTeam CFC
